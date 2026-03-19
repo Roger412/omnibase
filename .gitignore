@@ -1,0 +1,17 @@
+omnibase_ws/build
+omnibase_ws/log
+omnibase_ws/install
+omnibase_ws/.vscode
+firmware_stm32/STM32H7_OMNIBASE
+firmware_stm32/STM32H7_TESTS_OMNIBASE_CAN
+firmware_stm32/STM32H7_TESTS_OMNIBASE_FDCAN
+firmware_stm32/STM32H7_OMNIBASE_CAN (copy)
+
+# firmware & Cube IDE projects
+firmware_stm32/.metadata
+**/CM4/.settings
+**/CM4/Debug
+**/CM7/.settings
+**/CM7/Debug
+    
+firmware_esp32/Controller/.skip.esp32s2
